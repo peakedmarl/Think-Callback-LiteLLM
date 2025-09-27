@@ -1,0 +1,5 @@
+litellm[proxy]
+pytest
+fastapi
+uvicorn
+requests

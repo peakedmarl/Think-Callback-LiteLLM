@@ -1,0 +1,11 @@
+model_list:
+  - model_name: test-model
+    litellm_params:
+      model: openai/deepseek-ai/DeepSeek-V3.1-Terminus
+      api_base: "https://llm.chutes.ai/v1"
+      api_key: "cpk_ca5129ace707492996c2f3c4e7b7c373.7f402176f2e55d1a8af0647e1cc1221d.gIPwhuir5PL8WEblok6OG94LM6ENfbpu"
+      drop_params: true
+      temperature: 0.5
+
+litellm_settings:
+  callbacks: ["custom_callbacks.proxy_handler_instance"]
